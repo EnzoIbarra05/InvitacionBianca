@@ -1,0 +1,89 @@
+.primera-container {
+    width: 100%;
+    min-height: 35vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #3a3a3a;
+
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+
+.primera-frase {
+    width: min(900px, 90%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* Línea superior */
+.primera-frase::before {
+    content: "";
+    width: 100%;
+    height: 1px;
+
+    background-color: white;
+
+    margin-bottom: 35px;
+}
+
+/* Línea inferior */
+.primera-frase::after {
+    content: "";
+    width: 100%;
+    height: 1px;
+
+    background-color: white;
+
+    margin-top: 35px;
+}
+
+.primera-parrafo {
+    margin: 0;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: clamp(15px, 2vw, 20px);
+    font-weight: 400;
+
+    line-height: 1.8;
+    letter-spacing: 2px;
+
+    color: white;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    .primera-container {
+        min-height: auto;
+        padding: 50px 20px;
+    }
+
+    .primera-frase {
+        width: 100%;
+    }
+
+    .primera-frase::before {
+        margin-bottom: 25px;
+    }
+
+    .primera-frase::after {
+        margin-top: 25px;
+    }
+
+    .primera-parrafo {
+        font-size: 13px;
+        line-height: 1.9;
+        letter-spacing: 1.5px;
+    }
+}

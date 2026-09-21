@@ -1,0 +1,282 @@
+.regalos-container {
+    width: 100%;
+    min-height: 50vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #ffff;
+
+    padding: 70px 20px;
+    box-sizing: border-box;
+}
+
+.regalos-content {
+    width: min(800px, 90%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+.regalos-titulo {
+    margin: 0 0 30px;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: clamp(18px, 2.5vw, 25px);
+    font-weight: 400;
+
+    letter-spacing: 5px;
+
+    color: #364b4a;
+}
+
+.regalos-icono {
+    width: 90px;
+    height: 90px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #789d99;
+    border-radius: 50%;
+
+    color: #527773;
+
+    margin-bottom: 30px;
+}
+
+.regalos-texto {
+    margin: 0;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: clamp(14px, 2vw, 18px);
+
+    line-height: 1.9;
+    letter-spacing: 1px;
+
+    color: #527773;
+}
+
+.regalos-boton {
+    margin-top: 30px;
+
+    padding: 14px 28px;
+
+    border: 1px solid #527773;
+    border-radius: 2px;
+
+    background-color: transparent;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    color: #364b4a;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.regalos-boton:hover {
+    background-color: #527773;
+    color: white;
+}
+
+
+/* =========================
+   SOBRE VIRTUAL
+========================= */
+
+.sobre-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background-color: rgba(35, 48, 47, 0.65);
+
+    backdrop-filter: blur(4px);
+}
+
+.sobre-modal {
+    position: relative;
+
+    width: min(480px, 100%);
+
+    padding: 50px 35px 40px;
+
+    box-sizing: border-box;
+
+    background-color: #f8f5f0;
+
+    text-align: center;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+
+    animation: aparecerSobre 0.3s ease;
+}
+
+@keyframes aparecerSobre {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.sobre-cerrar {
+    position: absolute;
+
+    top: 12px;
+    right: 16px;
+
+    border: none;
+
+    background: transparent;
+
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 200;
+
+    color: #527773;
+
+    cursor: pointer;
+}
+
+.sobre-icono {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #789d99;
+    border-radius: 50%;
+
+    color: #527773;
+}
+
+.sobre-modal h3 {
+    margin: 0;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+
+    letter-spacing: 3px;
+
+    color: #364b4a;
+}
+
+.sobre-subtitulo {
+    margin: 18px 0 25px;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: #527773;
+}
+
+.alias-box {
+    padding: 20px;
+
+    border: 1px solid #789d99;
+
+    background-color: #dff3f1;
+}
+
+.alias-box span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: #789d99;
+}
+
+.alias-box strong {
+    display: block;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+
+    letter-spacing: 2px;
+
+    color: #364b4a;
+}
+
+.sobre-gracias {
+    margin: 25px 0 0;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    color: #789d99;
+}
+
+
+@media (max-width: 600px) {
+
+    .regalos-container {
+        min-height: 45vh;
+        padding: 55px 20px;
+    }
+
+    .regalos-titulo {
+        margin-bottom: 25px;
+        letter-spacing: 4px;
+    }
+
+    .regalos-icono {
+        width: 75px;
+        height: 75px;
+        margin-bottom: 25px;
+    }
+
+    .regalos-texto {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .regalos-boton {
+        margin-top: 25px;
+        padding: 13px 22px;
+    }
+
+    .sobre-modal {
+        padding: 45px 25px 35px;
+    }
+
+    .alias-box strong {
+        font-size: 17px;
+    }
+}

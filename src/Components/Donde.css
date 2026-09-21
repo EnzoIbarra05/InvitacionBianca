@@ -1,0 +1,152 @@
+.donde-container {
+    width: 100%;
+    min-height: 50vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #f2f8f7;
+
+    padding: 70px 20px;
+    box-sizing: border-box;
+}
+
+.donde-content {
+    width: min(800px, 90%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* TÍTULO */
+
+.donde-titulo {
+    margin: 0 0 30px;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: clamp(18px, 2.5vw, 25px);
+    font-weight: 400;
+
+    letter-spacing: 5px;
+
+    color: #364b4a;
+}
+
+
+/* ICONO */
+
+.donde-icono {
+    width: 90px;
+    height: 90px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #789d99;
+    border-radius: 50%;
+
+    font-size: 42px;
+
+    margin-bottom: 25px;
+
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+
+/* LUGAR */
+
+.donde-lugar {
+    margin: 0;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: 400;
+
+    letter-spacing: 3px;
+
+    color: #263c3b;
+}
+
+
+/* DIRECCIÓN */
+
+.donde-direccion {
+    margin: 12px 0 30px;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    color: #6d8582;
+}
+
+
+/* BOTÓN */
+
+.donde-boton {
+    border: none;
+
+    padding: 14px 32px;
+
+    background-color: #527773;
+    color: white;
+
+    font-family: "Doppio One", sans-serif;
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.donde-boton:hover {
+    background-color: #364f4c;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .donde-container {
+        min-height: 45vh;
+        padding: 55px 20px;
+    }
+
+    .donde-titulo {
+        margin-bottom: 25px;
+        letter-spacing: 4px;
+    }
+
+    .donde-icono {
+        width: 75px;
+        height: 75px;
+        font-size: 35px;
+    }
+
+    .donde-lugar {
+        letter-spacing: 2px;
+    }
+
+    .donde-direccion {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .donde-boton {
+        padding: 13px 27px;
+    }
+}
