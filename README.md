@@ -70,6 +70,12 @@ Cada enlace muestra los nombres correspondientes sin necesidad de crear una pág
 
 La interfaz está optimizada para ofrecer una experiencia cómoda y visualmente consistente en diferentes tamaños de pantalla.
 
+## 🌐 Demo online
+
+Podés visitar la invitación web desde el siguiente enlace:
+
+🔗 [Ver invitación de Bianca Ailin](https://invitacion-bianca-kappa.vercel.app/)
+
 ## 👨‍💻 Desarrollador
 
 **Enzo Ibarra**
